@@ -10,5 +10,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY src/ ./src/
 COPY documents/ ./documents/
+COPY tests/ ./tests/
 
 CMD ["python", "-m", "src.main"]
